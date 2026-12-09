@@ -7,7 +7,7 @@ Stdlib only, no network, deterministic.
 import os
 
 SENTENCE = (
-    "My phone rejected my own fingerprint because my hands were "
+    "My phone snubbed my own fingerprint because my hands were "
     "slick with dish soap, and I apologized to it like it could forgive me."
 )
 
